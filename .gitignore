@@ -1,11 +1,7 @@
 __pycache__/
 data/
 unclassified/
-models/
 .vscode/
 .env
 venv/
 .venv/
-*.jpg
-*.jpeg
-*.png
